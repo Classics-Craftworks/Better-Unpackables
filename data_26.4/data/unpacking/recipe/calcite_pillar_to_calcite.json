@@ -4,7 +4,7 @@
         "minecraft:calcite_pillar"
     ],
     "result": {
-        "id": "minecraft:calcite_block",
+        "id": "minecraft:calcite",
         "count": 1
     }
 }
