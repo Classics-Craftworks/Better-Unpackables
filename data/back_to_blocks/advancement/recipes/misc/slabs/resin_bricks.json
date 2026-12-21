@@ -14,7 +14,7 @@
 		"has_the_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipes": "back_to_blocks:slabs/red_sandstone"
+				"recipes": "back_to_blocks:slabs/resin_bricks"
 			}
 		}
 	},
@@ -26,7 +26,7 @@
 	],
 	"rewards": {
 		"recipes": [
-			"back_to_blocks:slabs/red_sandstone"
+			"back_to_blocks:slabs/resin_bricks"
 		]
 	}
 }
