@@ -1,10 +1,12 @@
 {
     "type": "crafting_shapeless",
     "ingredients": [
+        "minecraft:poplar_wood",
+        "minecraft:poplar_wood",
         "minecraft:poplar_wood"
     ],
     "result": {
         "id": "minecraft:poplar_log",
-        "count": 1
+        "count": 4
     }
 }

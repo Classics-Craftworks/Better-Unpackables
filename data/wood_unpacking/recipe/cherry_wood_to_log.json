@@ -1,10 +1,12 @@
 {
     "type": "crafting_shapeless",
     "ingredients": [
+        "minecraft:cherry_wood",
+        "minecraft:cherry_wood",
         "minecraft:cherry_wood"
     ],
     "result": {
         "id": "minecraft:cherry_log",
-        "count": 1
+        "count": 4
     }
 }

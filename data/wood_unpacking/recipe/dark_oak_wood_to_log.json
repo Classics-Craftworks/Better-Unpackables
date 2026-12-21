@@ -1,10 +1,12 @@
 {
     "type": "crafting_shapeless",
     "ingredients": [
+        "minecraft:dark_oak_wood",
+        "minecraft:dark_oak_wood",
         "minecraft:dark_oak_wood"
     ],
     "result": {
         "id": "minecraft:dark_oak_log",
-        "count": 1
+        "count": 4
     }
 }
