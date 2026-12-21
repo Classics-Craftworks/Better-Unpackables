@@ -2,7 +2,7 @@
 	"pack": {
 		"min_format": 121,
 		"max_format": 129,
-		"description": "§bBetter Unpackables\n§7v5.1.0 §8/ §f26.3-26.4.1"
+		"description": "§bBetter Unpackables\n§7v5.2.0-b1 §8/ §f26.3-26.4.1"
     },
     "overlays": {
         "entries": [

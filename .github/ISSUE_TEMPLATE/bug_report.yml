@@ -28,6 +28,7 @@ body:
       label: Version
       description: Which version of Better Unpackables are you using? If it's not listed, please consider updating!
       options:
+        - v5.2.0-beta.1
         - v5.1.0
         - v5.1.0+mod
         - v5.0.1
@@ -47,7 +48,7 @@ body:
     attributes:
       label: Mod Loader Version
       description: If running as a mod, which mod loader (and Fabric API version, if running Fabric/Quilt) are you using?
-      placeholder: "Examples: 'Fabric Loader 0.20.1 with Fabric API 0.170.0 for Minecraft 26.4.1' or 'NeoForge 26.4.1.0'"
+      placeholder: "Examples: 'Fabric Loader 0.20.1 with Fabric API 0.170.0 for Minecraft 26.4.1' or 'NeoForge 26.4.1.4'"
     validations:
       required: false
   - type: input
