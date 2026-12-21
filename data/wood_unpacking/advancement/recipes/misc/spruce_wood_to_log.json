@@ -1,0 +1,32 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "wood_unpacking:spruce_wood_to_log"
+        ]
+    },
+    "criteria": {
+        "has_spruce_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:spruce_wood"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipes": "wood_unpacking:spruce_wood_to_log"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_spruce_wood",
+            "has_recipe"
+        ]
+    ]
+}

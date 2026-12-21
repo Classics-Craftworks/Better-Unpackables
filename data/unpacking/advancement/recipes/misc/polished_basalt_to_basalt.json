@@ -1,0 +1,32 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "unpacking:polished_basalt_to_basalt"
+        ]
+    },
+    "criteria": {
+        "has_polished_basalt": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:polished_basalt"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipes": "unpacking:polished_basalt_to_basalt"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_polished_basalt",
+            "has_recipe"
+        ]
+    ]
+}

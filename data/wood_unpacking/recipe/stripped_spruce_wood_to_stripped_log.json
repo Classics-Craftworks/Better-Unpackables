@@ -1,0 +1,10 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "minecraft:stripped_spruce_wood"
+    ],
+    "result": {
+        "id": "minecraft:stripped_spruce_log",
+        "count": 1
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "unpacking:calcite_pillar_to_calcite"
+        ]
+    },
+    "criteria": {
+        "has_calcite_pillar": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:calcite_pillar"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipes": "unpacking:calcite_pillar_to_calcite"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_calcite_pillar",
+            "has_recipe"
+        ]
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "unpacking:purpur_pillar_to_purpur_block"
+        ]
+    },
+    "criteria": {
+        "has_purpur_pillar": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:purpur_pillar"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipes": "unpacking:purpur_pillar_to_purpur_block"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_purpur_pillar",
+            "has_recipe"
+        ]
+    ]
+}

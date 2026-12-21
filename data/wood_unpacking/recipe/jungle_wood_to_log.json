@@ -1,0 +1,10 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "minecraft:jungle_wood"
+    ],
+    "result": {
+        "id": "minecraft:jungle_log",
+        "count": 1
+    }
+}

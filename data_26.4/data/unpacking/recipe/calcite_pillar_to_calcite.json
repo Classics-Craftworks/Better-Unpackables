@@ -1,0 +1,10 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "minecraft:calcite_pillar"
+    ],
+    "result": {
+        "id": "minecraft:calcite_block",
+        "count": 1
+    }
+}

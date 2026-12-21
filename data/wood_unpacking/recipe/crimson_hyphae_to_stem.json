@@ -1,0 +1,10 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "minecraft:crimson_hyphae"
+    ],
+    "result": {
+        "id": "minecraft:crimson_stem",
+        "count": 1
+    }
+}

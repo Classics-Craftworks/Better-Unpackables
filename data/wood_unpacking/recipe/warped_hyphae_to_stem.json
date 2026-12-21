@@ -1,0 +1,10 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "minecraft:warped_hyphae"
+    ],
+    "result": {
+        "id": "minecraft:warped_stem",
+        "count": 1
+    }
+}

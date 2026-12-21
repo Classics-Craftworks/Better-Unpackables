@@ -1,0 +1,10 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "minecraft:oak_wood"
+    ],
+    "result": {
+        "id": "minecraft:oak_log",
+        "count": 1
+    }
+}

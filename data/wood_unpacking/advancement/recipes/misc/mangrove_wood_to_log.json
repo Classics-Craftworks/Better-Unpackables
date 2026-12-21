@@ -1,0 +1,32 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "wood_unpacking:mangrove_wood_to_log"
+        ]
+    },
+    "criteria": {
+        "has_mangrove_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:mangrove_wood"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipes": "wood_unpacking:mangrove_wood_to_log"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_mangrove_wood",
+            "has_recipe"
+        ]
+    ]
+}

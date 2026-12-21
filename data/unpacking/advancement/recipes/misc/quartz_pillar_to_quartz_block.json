@@ -1,0 +1,32 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "unpacking:quartz_pillar_to_quartz_block"
+        ]
+    },
+    "criteria": {
+        "has_quartz_pillar": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:quartz_pillar"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipes": "unpacking:quartz_pillar_to_quartz_block"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_quartz_pillar",
+            "has_recipe"
+        ]
+    ]
+}

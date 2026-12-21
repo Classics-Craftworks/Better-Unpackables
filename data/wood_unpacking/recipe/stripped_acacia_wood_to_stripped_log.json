@@ -1,0 +1,10 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "minecraft:stripped_acacia_wood"
+    ],
+    "result": {
+        "id": "minecraft:stripped_acacia_log",
+        "count": 1
+    }
+}

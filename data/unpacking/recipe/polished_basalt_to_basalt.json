@@ -1,0 +1,10 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "minecraft:polished_basalt"
+    ],
+    "result": {
+        "id": "minecraft:basalt",
+        "count": 1
+    }
+}
