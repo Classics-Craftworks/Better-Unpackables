@@ -2,7 +2,7 @@
     "parent": "minecraft:recipes/root",
     "rewards": {
         "recipes": [
-            "functional:doors/birch_shelf"
+            "functional:shelves/birch_shelf"
         ]
     },
     "criteria": {

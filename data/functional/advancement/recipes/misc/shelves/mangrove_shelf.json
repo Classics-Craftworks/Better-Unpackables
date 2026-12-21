@@ -2,7 +2,7 @@
     "parent": "minecraft:recipes/root",
     "rewards": {
         "recipes": [
-            "functional:doors/mangrove_shelf"
+            "functional:shelves/mangrove_shelf"
         ]
     },
     "criteria": {

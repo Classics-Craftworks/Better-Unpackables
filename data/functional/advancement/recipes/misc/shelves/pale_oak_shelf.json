@@ -2,7 +2,7 @@
     "parent": "minecraft:recipes/root",
     "rewards": {
         "recipes": [
-            "functional:doors/pale_oak_shelf"
+            "functional:shelves/pale_oak_shelf"
         ]
     },
     "criteria": {

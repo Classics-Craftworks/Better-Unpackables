@@ -2,7 +2,7 @@
     "parent": "minecraft:recipes/root",
     "rewards": {
         "recipes": [
-            "functional:doors/spruce_shelf"
+            "functional:shelves/spruce_shelf"
         ]
     },
     "criteria": {

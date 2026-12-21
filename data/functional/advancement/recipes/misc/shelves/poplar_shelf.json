@@ -2,7 +2,7 @@
     "parent": "minecraft:recipes/root",
     "rewards": {
         "recipes": [
-            "functional:doors/poplar_shelf"
+            "functional:shelves/poplar_shelf"
         ]
     },
     "criteria": {
