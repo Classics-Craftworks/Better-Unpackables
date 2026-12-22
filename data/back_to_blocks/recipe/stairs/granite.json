@@ -4,6 +4,7 @@
 		"count": 4
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:granite_stairs",
 		"minecraft:granite_stairs",

@@ -4,6 +4,7 @@
 		"count": 4
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:crimson_stairs",
 		"minecraft:crimson_stairs",

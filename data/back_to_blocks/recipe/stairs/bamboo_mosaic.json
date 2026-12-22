@@ -4,6 +4,7 @@
 		"count": 4
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:bamboo_mosaic_stairs",
 		"minecraft:bamboo_mosaic_stairs",

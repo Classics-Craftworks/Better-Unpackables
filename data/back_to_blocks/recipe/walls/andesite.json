@@ -4,6 +4,7 @@
 		"count": 3
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:andesite_wall",
 		"minecraft:andesite_wall",

@@ -4,6 +4,7 @@
 		"count": 4
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:green_concrete_stairs",
 		"minecraft:green_concrete_stairs",

@@ -4,6 +4,7 @@
 		"count": 3
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:blackstone_wall",
 		"minecraft:blackstone_wall",

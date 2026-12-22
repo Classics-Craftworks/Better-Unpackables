@@ -4,6 +4,7 @@
 		"count": 3
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:tuff_brick_wall",
 		"minecraft:tuff_brick_wall",

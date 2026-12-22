@@ -1,5 +1,6 @@
 {
     "type": "crafting_shapeless",
+    "category": "building",
     "group": "sand",
     "ingredients": [
         "minecraft:sandstone"

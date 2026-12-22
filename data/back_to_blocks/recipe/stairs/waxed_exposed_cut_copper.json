@@ -4,6 +4,7 @@
 		"count": 4
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:waxed_exposed_cut_copper_stairs",
 		"minecraft:waxed_exposed_cut_copper_stairs",

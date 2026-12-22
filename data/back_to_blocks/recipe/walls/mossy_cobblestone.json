@@ -4,6 +4,7 @@
 		"count": 3
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:mossy_cobblestone_wall",
 		"minecraft:mossy_cobblestone_wall",

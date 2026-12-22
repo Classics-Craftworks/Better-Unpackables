@@ -4,6 +4,7 @@
 		"count": 1
 	},
 	"type": "crafting_shaped",
+	"category": "building",
 	"pattern": [
 		"##"
 	],

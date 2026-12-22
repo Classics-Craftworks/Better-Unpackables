@@ -4,6 +4,7 @@
 		"count": 4
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:polished_calcite_stairs",
 		"minecraft:polished_calcite_stairs",

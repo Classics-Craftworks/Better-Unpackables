@@ -4,6 +4,7 @@
 		"count": 3
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:cinnabar_brick_wall",
 		"minecraft:cinnabar_brick_wall",

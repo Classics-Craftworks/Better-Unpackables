@@ -4,6 +4,7 @@
 		"count": 4
 	},
 	"type": "crafting_shapeless",
+	"category": "building",
 	"ingredients": [
 		"minecraft:cyan_wool_stairs",
 		"minecraft:cyan_wool_stairs",
