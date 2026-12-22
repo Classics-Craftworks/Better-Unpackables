@@ -1,5 +1,6 @@
 {
     "type": "crafting_shapeless",
+    "group": "iron_item_unpacking",
     "ingredients": [
         "minecraft:heavy_weighted_pressure_plate"
     ],
