@@ -1,6 +1,6 @@
 {
     "type": "crafting_shapeless",
-    "group": "planks",
+    "group": "copper_item_unpacking",
     "ingredients": [
         "#functional:copper_doors"
     ],
