@@ -28,11 +28,10 @@ body:
       label: Version
       description: Which version of Better Unpackables are you using? If it's not listed, please consider updating!
       options:
-        - v5.2.0-pre.1
+        - v5.2.0
+        - v5.2.0+mod
         - v5.1.0
         - v5.1.0+mod
-        - v5.0.1
-        - v5.0.1+mod
     validations:
       required: true
   - type: input
