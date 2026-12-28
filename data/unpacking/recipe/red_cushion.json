@@ -1,5 +1,7 @@
 {
     "type": "crafting_shapeless",
+    "category": "building",
+    "group": "cushions_to_slabs",
     "ingredients": [
         "minecraft:red_cushion"
     ],

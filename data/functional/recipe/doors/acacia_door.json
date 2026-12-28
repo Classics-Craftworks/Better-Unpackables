@@ -1,6 +1,7 @@
 {
     "type": "crafting_shapeless",
-    "group": "planks",
+    "category": "building",
+    "group": "doors_to_planks",
     "ingredients": [
         "minecraft:acacia_door"
     ],

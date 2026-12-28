@@ -1,6 +1,7 @@
 {
     "type": "crafting_shapeless",
-    "group": "planks",
+    "category": "building",
+    "group": "pressure_plates_to_planks",
     "ingredients": [
         "minecraft:warped_pressure_plate"
     ],

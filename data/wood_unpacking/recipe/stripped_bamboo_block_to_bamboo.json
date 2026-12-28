@@ -1,5 +1,6 @@
 {
     "type": "crafting_shapeless",
+    "group": "wood_to_logs",
     "ingredients": [
         "minecraft:stripped_bamboo_block",
         "minecraft:stripped_bamboo_block"

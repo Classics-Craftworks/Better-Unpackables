@@ -1,5 +1,7 @@
 {
     "type": "crafting_shapeless",
+    "category": "building",
+    "group": "wood_to_logs",
     "ingredients": [
         "minecraft:stripped_mangrove_wood",
         "minecraft:stripped_mangrove_wood",

@@ -1,6 +1,7 @@
 {
     "type": "crafting_shapeless",
-    "group": "planks",
+    "category": "building",
+    "group": "boats_to_planks",
     "ingredients": [
         "minecraft:oak_boat"
     ],
