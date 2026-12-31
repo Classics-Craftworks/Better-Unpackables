@@ -1,6 +1,6 @@
 # Better Unpackables Usage License
 
-**Copyright (c) 2024-2026 Classic36. Effective December 21, 2026.**
+**Copyright (c) 2024-2027 Classic36. Effective December 21, 2026.**
 
 You can use, modify, and share this pack/mod, as long as you follow these terms.
 
